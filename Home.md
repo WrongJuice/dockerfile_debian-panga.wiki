@@ -1,0 +1,36 @@
+# Introduction :
+
+Le but de ce projet est de grandement faciliter le travail des développeurs dans leur travail vis à vis d'un projet déjà existant spécifique.
+Ce projet tournera sur un environnement Debian.
+***
+# Étape 1 : Installation de Docker
+
+Pour pouvoir profiter de ce projet, vous devrez utiliser Docker.
+Veuillez vous référer à la documentation officiel en fonction de votre OS :
+
+***
+
+* Mac OS :
+[Installation de Docker pour Mac (documentation officielle)](https://docs.docker.com/docker-for-mac/install/)
+***
+* Windows :
+[Installation de Docker pour Windows (documentation officielle)](https://docs.docker.com/docker-for-windows/install/)
+***
+* Cent OS :
+[Installation de Docker pour Cent OS (documentation officielle)](https://docs.docker.com/install/linux/docker-ce/centos/)
+***
+* Debian :
+[Installation de Docker pour Debian (documentation officielle)](https://docs.docker.com/install/linux/docker-ce/debian/)
+***
+* Fedora :
+[Installation de Docker pour Fedora (documentation officielle)](https://docs.docker.com/install/linux/docker-ce/fedora/)
+***
+* Ubuntu :
+[Installation de Docker pour Ubuntu (documentation officielle)](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+***
+# Étape 2 : Compilation de l'image
+
+Tout d'abord, il faut récupérer le fichier **Dockerfile** ici.
+Ensuite, il faut ouvrir un terminal et se placer à dans le répertoire où le fichier est stocké (le fichier ne doit pas être renommé et doit impérativement s'appeler "Dockerfile").
+Enfin, il faut exécuter la commande suivante :
+``
