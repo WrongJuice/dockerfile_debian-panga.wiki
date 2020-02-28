@@ -30,7 +30,29 @@ Veuillez vous référer à la documentation officiel en fonction de votre OS :
 ***
 # Étape 2 : Compilation de l'image
 
-Tout d'abord, il faut récupérer le fichier **Dockerfile** ici.
-Ensuite, il faut ouvrir un terminal et se placer à dans le répertoire où le fichier est stocké (le fichier ne doit pas être renommé et doit impérativement s'appeler "Dockerfile").
+Tout d'abord, il faut récupérer le fichier **`Dockerfile`** ici.
+Ensuite, il faut ouvrir un terminal et se placer à dans le répertoire où le fichier est stocké (le fichier ne doit pas être renommé et doit impérativement s'appeler `Dockerfile`, il est recommandé de placer ce fichier dans un répertoire vide).
+
 Enfin, il faut exécuter la commande suivante :
-``
+
+`docker build -t debian-panga .`
+
+où `debian-panga` sera le nom de l'image compilée.
+
+# Étape 3 : Lancement du premier conteneur
+
+Maintenant que l'image est compilée, il faut exécuter un conteneur associé à cette image, pour se faire il suffit de lancer la commande suivante :
+
+`docker run -v '{chemin du répertoire partagé}:/home/' -it --name panga debian-panga`
+
+où `{chemin du répertoire partagé}` sera un répertoire partagé entre votre machine et le futur conteneur qui sera en fait la racine de `/home/` pour celui-ci (il contiendra tous les projets).
+**Ne fermez pas/quittez pas le conteneur pour la prochaine étape.**
+
+# Étape 3 : Finalisation de l'installation (**impératif**)
+
+Placez le fichier `Panga.zip` et `install.sh` dans le dossier `{chemin du répertoire partagé}`.
+Puis dans le terminal associé au conteneur lancé dans l'étape précédente, exécutez la commande suivante :
+
+`/home/install`
+
+Cela va compiler les librairies nécessaires pour l'existant, traiter les ressources du fichier _.zip_ et effectuer quelques ajustements.
