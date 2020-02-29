@@ -1,3 +1,7 @@
+Introduction et sommaire
+
+Afin que tout se déroule sans accrocs, veuillez suivre l'ordre du sommaire dans l'utilisation de ce wiki
+
 Sommaire :
 
 1. [Installation](https://github.com/WrongJuice/dockerfile_debian-panga/wiki/Installation)
