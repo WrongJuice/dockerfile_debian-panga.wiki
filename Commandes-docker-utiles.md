@@ -3,7 +3,7 @@
 `docker image ls`
 ## Lister les conteneurs :
 
-`docker container ls -a` OU `docker ps -a
+`docker container ls -a` OU `docker ps -a`
 ## Supprimer une image :
 
 `docker image rm nomImage/idImage`
