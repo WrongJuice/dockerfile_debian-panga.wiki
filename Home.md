@@ -1,1 +1,1 @@
-Bienvenue sur le wiki, rendez vous sur 
+Bienvenue sur le wiki, rendez vous sur [Introduction & Sommaire](https://github.com/WrongJuice/dockerfile_debian-panga/wiki/Introduction-&-Sommaire) pour commencer :)
