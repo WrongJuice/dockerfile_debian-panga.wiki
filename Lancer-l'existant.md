@@ -1,0 +1,2 @@
+Pour lancer l'existant compilé, il vous suffit d'exécuter le script :
+lancez `/home/runExistant.sh`, si cela ne fonctionne pas vous pouvez vous déplacer dans `/home/` et exécuter le script en faisant : `./runExistant.sh`.
